@@ -1,0 +1,11 @@
+---
+- name: Instal nginx
+  apt:
+    name: nginx
+    update_cache: yes
+
+- name: Ensure nginx service is enable and started
+  service:
+    name: nginx
+    state: started
+    enabled: yes
